@@ -1,0 +1,46 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+*.pdb
+
+# Binários e artefatos de build Windows
+*.exe
+*.dll
+*.lib
+*.exp
+*.msi
+*.msix
+*.dmp
+*.etl
+*.evtx
+
+# Dados locais, caches e logs de execução
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+logs/
+data/
+cache/
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+secrets/
+
+# Sistema operacional e editores
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
